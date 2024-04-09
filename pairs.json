@@ -1,0 +1,4172 @@
+[
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x7b925e617aefd7fb3a93abe3a701135d7a1ba710"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xeecb5db986c20a8c88d8332e7e252a9671565751"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x9b08288c3be4f62bbf8d1c20ac9c5e6f9467d8b7"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa374094527e1673a86de625aa59517c5de346d32"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xae81fac689a1b4b1e06e7ef4a2ab4cd8ac0a087d"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xb6e57ed85c4c9dbfef2a68711e9d6f36c56e0fcb"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5b41eedcfc8e0ae47493d4945aa1ae4fe05430ff"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x45dda9cb7c25131df268515131f647d726f50608"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xe7e0eb9f6bcccfe847fdf62a3628319a092f11a2"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x86f1d8390222a3691c28938ec7404a1661e618e0"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xdac8a8e6dbf8c690ec6815e0ff03491b2770255d"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x781067ef296e5c4a4203f81c593274824b7c185d"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x31083a78e11b18e450fd139f9abea98cd53181b7"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x096c5ccb33cfc5732bcd1f3195c13dbefc4c82f4"
+  },
+  {
+    "baseTokenSymbol": "APEPE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x00a59c2d0f0f4837028d47a391decbffc1e10608"
+  },
+  {
+    "baseTokenSymbol": "SAND",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd85a25332b57cc447a791100e7317e534d553761"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x604229c960e5cacf2aaeac8be68ac07ba9df81c3"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa4d8c89f0c20efbe54cba9e7e7a7e509056228d9"
+  },
+  {
+    "baseTokenSymbol": "SAND",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xde92e7fbe021344ba02d9225792d219d3a2ddd58"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x88f3c15523544835ff6c738ddb30995339ad57d6"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf69e93771f11aecd8e554aa165c3fe7fd811530c"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x55caabb0d2b704fd0ef8192a7e35d8837e678207"
+  },
+  {
+    "baseTokenSymbol": "IXT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x304e57c752e854e9a233ae82fcc42f7568b81180"
+  },
+  {
+    "baseTokenSymbol": "FIRE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x60ea32a35f64628328f578c872dd6c6d81626aba"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd36ec33c8bed5a9f7b6630855f1533455b98a418"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x9ceff2f5138fc59eb925d270b8a7a9c02a1810f2"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xbb98b3d2b18aef63a3178023a920971cf5f29be4"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x24555b1e26407b8b56621da41f175c5e2b80f1b8"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x0e3eb2c75bd7dd0e12249d96b1321d9570764d77"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x94ab9e4553ffb839431e37cc79ba8905f45bfbea"
+  },
+  {
+    "baseTokenSymbol": "BONSAI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7a73f0e2bb9cf2a8f27e792908d68f9f58fa7375"
+  },
+  {
+    "baseTokenSymbol": "AIPEPE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc143161ed3ed8049bb63d8da42907c08a10e2269"
+  },
+  {
+    "baseTokenSymbol": "LGNS",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x882df4b0fb50a229c3b4124eb18c759911485bfb"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xefdc563f99310a5dd189eaaa91a1bf28034da94c"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xeef1a9507b3d505f0062f2be9453981255b503c8"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xeffa9e5e63ba18160ee26bda56b42f3368719615"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe3703608393727c6b3761471d13e064c77c8d836"
+  },
+  {
+    "baseTokenSymbol": "ADF",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x74171a9a649ec0f081be9557298d02f68bd79dc0"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1a34eabbe928bf431b679959379b2225d60d9cda"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6e7a5fafcec6bb1e78bae2a1f0b612012bf14827"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd385ac9c9bcc8b345080365bf9d3345f20f97db6"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xec15624fbb314eb05baad4ca49b7904c0cb6b645"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x4ccd010148379ea531d6c587cfdd60180196f9b1"
+  },
+  {
+    "baseTokenSymbol": "pointless",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xbca71dcdb10fc273be867243a0c8addfb49e0418"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0a28c2f5e0e8463e047c203f00f649812ae67e4f"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa5cd8351cbf30b531c7b11b0d9d3ff38ea2e280f"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x21988c9cfd08db3b5793c2c6782271dc94749251"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6669b4706cc152f359e947bca68e263a87c52634"
+  },
+  {
+    "baseTokenSymbol": "STG",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa34ec05da1e4287fa351c74469189345990a3f0c"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x257d365f7870742c87bb3a8a53a609979908799a"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6b75f2189f0e11c52e814e09e280eb1a9a8a094a"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x88aaeed1fcfca2eda30749afa9ad45a75c80e292"
+  },
+  {
+    "baseTokenSymbol": "TXAU",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6488adfdbb85ce0302faa6ac72c8693eba81df83"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xccb9d2100037f1253e6c1682adf7dc9944498aff"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6f9e92dd4734c168a734b873dc3db77e39552eb6"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x33bc9a6a200752ddd44f41dd978977e0699cc00d"
+  },
+  {
+    "baseTokenSymbol": "00",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe9516f66890ec8e8bb4dce296855205115ca6918"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xac4494e30a85369e332bdb5230d6d694d4259dbc"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0e44ceb592acfc5d3f09d996302eb4c499ff8c10"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x55ff76bffc3cdd9d5fdbbc2ece4528ecce45047e"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa9077cdb3d13f45b8b9d87c43e11bce0e73d8631"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd866fac7db79994d08c0ca2221fee08935595b4b"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x50eaedb835021e4a108b7290636d62e9765cc6d7"
+  },
+  {
+    "baseTokenSymbol": "NFTBS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9646f7cfbece44b94825f3aaec88d591941b8dc4"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xab52931301078e2405c3a3ebb86e11ad0dfd2cfd"
+  },
+  {
+    "baseTokenSymbol": "MPT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x71c5ce9df27ea2cef83bef4f4c241eaf6ccfc621"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf10c5d3bad214402c9a59b1170be00a9752317af"
+  },
+  {
+    "baseTokenSymbol": "BONSAI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xca17995e1bf0f8cd68510061d5e88a1c029f91dd"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3e31ab7f37c048fc6574189135d108df80f0ea26"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x00a6177c6455a29b8daa7144b2befc9f2147bb7e"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xadbf1854e5883eb8aa7baf50705338739e558e5b"
+  },
+  {
+    "baseTokenSymbol": "KOM",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0806a407d6eea72788d91c36829a19d424446040"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x98b9162161164de1ed182a0dfa08f5fbf0f733ca"
+  },
+  {
+    "baseTokenSymbol": "FAR",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x6b488bcf67aa992f4a4f26fbc5ae3fca079b760b"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcd353f79d9fade311fc3119b841e1f456b54e858"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa6aedf7c4ed6e821e67a6bfd56fd1702ad9a9719"
+  },
+  {
+    "baseTokenSymbol": "MAMAI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x71501ff5a016a9a4518082ad3ea1d4f8c1ac41a4"
+  },
+  {
+    "baseTokenSymbol": "OET",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x1f30fb3547ca29f53b62211e08a1321931c794f0"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x479e1b71a702a595e19b6d5932cd5c863ab57ee0"
+  },
+  {
+    "baseTokenSymbol": "NAKA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1ad30c12200cd340cdf7a315a5f6b89921ac7651"
+  },
+  {
+    "baseTokenSymbol": "PI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x452861b678a479a832ad51125ae2ebbbcadfe068"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc4c06c9a239f94fc0a1d3e04d23c159ebe8316f1"
+  },
+  {
+    "baseTokenSymbol": "NITRO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x032d86f50ee9c0c361f268bd7c08013465e29968"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x5645dcb64c059aa11212707fbf4e7f984440a8cf"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xce67850420c82db45eb7feeccd2d181300d2bdb3"
+  },
+  {
+    "baseTokenSymbol": "VDT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x61d3f523cd7e93d8def89bb5d5c4ec178f7cfe76"
+  },
+  {
+    "baseTokenSymbol": "KLIMA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x5786b267d35f9d011c4750e0b0ba584e1fdbead1"
+  },
+  {
+    "baseTokenSymbol": "KOM",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe0a1fd98e9d151babce27fa169ae5d0ff180f1a4"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x32fae204835e08b9374493d6b4628fd1f87dd045"
+  },
+  {
+    "baseTokenSymbol": "AKRE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x65906dbdfca73c67cf35744864d2f3f9f71a8c44"
+  },
+  {
+    "baseTokenSymbol": "METAL",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x36165b14423425228d7ef62b3ffa799d446347c1"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x254aa3a898071d6a2da0db11da73b02b4646078f"
+  },
+  {
+    "baseTokenSymbol": "MUC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x631676ec6fa89c078f2995aa7be0eb52b1ab9cb8"
+  },
+  {
+    "baseTokenSymbol": "CCC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xac2d2d7a339082f456bf11498791e696bffd7d85"
+  },
+  {
+    "baseTokenSymbol": "STG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa35e3bca4377b3fd99b5ede28fcc3d154e128745"
+  },
+  {
+    "baseTokenSymbol": "VCNT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd29c2df656b2e4ae6b6817ccc2ebe932fc6a950b"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x2db87c4831b2fec2e35591221455834193b50d1b"
+  },
+  {
+    "baseTokenSymbol": "BLOK",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa022ae9cfadefd62d70b510c27dc3d5db67ca43b"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xbc8f3da0bd42e1f2509cd8671ce7c7e5f7fd39c8"
+  },
+  {
+    "baseTokenSymbol": "BRLA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6bfa6e9f89383e506229ab55b87fdfe05c20f54f"
+  },
+  {
+    "baseTokenSymbol": "DE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xda53afe8ca5f935e19d1af46d7524460cea09862000200000000000000000c9a-0x081ec4c0e30159c8259bad8f4887f83010a681dc-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4d05f2a005e6f36633778416764e82d1d12e7fbb"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x5a061dd9805cf1ef40ad132e7a9cb163503ee5fc"
+  },
+  {
+    "baseTokenSymbol": "OM",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xff2bbcb399ad50bbd06debadd47d290933ae1038"
+  },
+  {
+    "baseTokenSymbol": "axlUSDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x647fb01a63de9a551b39c7915693b25e6bcec502"
+  },
+  {
+    "baseTokenSymbol": "amWETH",
+    "quotoTokenSymbol": "am3CRV",
+    "pairContractAddress": "0x92215849c439e1f8612b6646060b4e3e5ef822cc-0x28424507fefb6f7f8e9d3860f56504e4e5f5f390-0xe7a24ef0c5e95ffb0f6684b813a78f2a3ad7d171"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xeef611894ceae652979c9d0dae1deb597790c6ee"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf369277650ad6654f25412ea8bfbd5942733babc"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x264e6bc3f95633725658e4d9640f7f7d9100f6ac"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc4e595acdd7d12fec385e5da5d43160e8a0bac0e"
+  },
+  {
+    "baseTokenSymbol": "MUC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x91e86a798d168cbc5abeb6e22e2f4b889805b037"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x80deece4befd9f27d2df88064cf75f080d3ce1b2"
+  },
+  {
+    "baseTokenSymbol": "PolyCat",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa0e70599f8008da9a810f6a056d57e05efc19f0d"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x65d43b64e3b31965cd5ea367d4c2b94c03084797"
+  },
+  {
+    "baseTokenSymbol": "mOCEAN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5a94f81d25c73eddbdd84b84e8f6d36c58270510"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xb580229645b240a368768ec3e88cb67a41ebbc5b"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x7e02ae3f794ebade542c92973eb1c46d7e2e935d"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x853ee4b2a13f8a742d64c8f088be7ba2131f670d"
+  },
+  {
+    "baseTokenSymbol": "BONSAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x86c0eaef5bc9b2e13fd33ebb7df2d9401a2e0f15"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x8cfaab34f5159abf9c35587ac40d09a05dc94765"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf3eb2f17eafbf35e92c965a954c6e7693187057d"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0297e37f1873d2dab4487aa67cd56b58e2f27875000100000000000000000002-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x2791bca1f2de4661ed88a30c99a7a9449aa84174"
+  },
+  {
+    "baseTokenSymbol": "EURA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3fa147d6309abeb5c1316f7d8a7d8bd023e0cd80"
+  },
+  {
+    "baseTokenSymbol": "BOMB",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x8b4e00810c927bb1c02dee73d714a31121689ab3"
+  },
+  {
+    "baseTokenSymbol": "VSX",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xb1262124e81c186ac949b175e560c6901a1cad58"
+  },
+  {
+    "baseTokenSymbol": "AGC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8837a61644d523cbe5216dde226f8f85e3aa9be3"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0x8b1fd78ad67c7da09b682c5392b65ca7caa101b9"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xb694e3bdd4bcdf843510983d257679d1e627c474"
+  },
+  {
+    "baseTokenSymbol": "TBA",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x58f4112b2f44185d2613313bf2f0c6736a2717a6"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3bd8a254163f8328efcc4f8c36da566753462433000200000000000000000dc1-0x3c499c542cef5e3811e1192ce70d8cc03d5c3359-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2aceda63b5e958c45bd27d916ba701bc1dc08f7a"
+  },
+  {
+    "baseTokenSymbol": "SOIL",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x11bcc5b9fbcd882952fec8ae95214036a981797b"
+  },
+  {
+    "baseTokenSymbol": "VAI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xde9d7807dc28b8827f98875105588218368d2146"
+  },
+  {
+    "baseTokenSymbol": "PsyopC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5400df5aee49cc39c4c35f5ac1191ad15ede5e48"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x8f16a8e864162ec84a2906646e08a561b5a7f72d"
+  },
+  {
+    "baseTokenSymbol": "WGC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa0732184a883e27135dd8f03013b922854096384"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf1a12338d39fc085d8631e1a745b5116bc9b2a32"
+  },
+  {
+    "baseTokenSymbol": "METAL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x273d580e9ceadca5b2a8ceb5ebb38a70511377cb"
+  },
+  {
+    "baseTokenSymbol": "WNT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x21f9ccc081a17b89c54cd215fea0097fcf07b125"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa1cfb393607d1a6888d273b762832ed14c8b56b1"
+  },
+  {
+    "baseTokenSymbol": "NAKA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe6c36eed27c2e8ecb9a233bf12da06c9730b5955"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0297e37f1873d2dab4487aa67cd56b58e2f27875000100000000000000000002-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3d0acd52ee4a9271a0ffe75f9b91049152bac64b"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x167384319b41f7094e62f7506409eb38079abff8"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x2cf7252e74036d1da831d11089d326296e64a728"
+  },
+  {
+    "baseTokenSymbol": "BOM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x9ff7ef52f423e06edb23859006372974a9692f9c"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6f09e1a2e6fb877609396082f21aaba7819fec71"
+  },
+  {
+    "baseTokenSymbol": "GRT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd8bd45afc16c2b483826c26ca47e2439880c6beb"
+  },
+  {
+    "baseTokenSymbol": "XSGD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1f6082db7c8f4b199e17090cd5c8831a1dad1997"
+  },
+  {
+    "baseTokenSymbol": "PIG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x463fe9f516c5aaec55613aad0346e5e5d799c58b"
+  },
+  {
+    "baseTokenSymbol": "DIMO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcf234b12858275c2730d8efe1a23e633026c901d"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x7baf833f82bb1971f99a5a5d84bed1d5d0dedd70"
+  },
+  {
+    "baseTokenSymbol": "SMT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xda71299ff6bdac31bdcafde52a41d460f17e3ad9"
+  },
+  {
+    "baseTokenSymbol": "VOXEL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2a08c38c7e1fa969325e2b64047abb085dec3756"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8c862d100b94d95a49d91958c9e8c2c348d00f04"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3d86a4b8c1b55509792d57e0c038128cc9c14fe7"
+  },
+  {
+    "baseTokenSymbol": "amWBTC",
+    "quotoTokenSymbol": "am3CRV",
+    "pairContractAddress": "0x92215849c439e1f8612b6646060b4e3e5ef822cc-0x5c2ed810328349100a66b82b78a1791b101c9d61-0xe7a24ef0c5e95ffb0f6684b813a78f2a3ad7d171"
+  },
+  {
+    "baseTokenSymbol": "TXAG",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6cd22380745d4e4a5b674f692a1e84281e5e0896"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xe1e09ce7aac2740846d9b6d9d56f588c65314ecb000200000000000000000dbe-0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "TEMA",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc7ed25bfbadaff67400f5c0b29a4472ae895d3bf"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x76d9553f9910c5cf1f5dbbb210dc95bc5a63ee68"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x44720a6f572649526ac9073cae9200755cc78e0a"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3bfcb475e528f54246f1847ec0e7b53dd88bda4e"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3dc10d7bfb94eeb009203e84a653e5764f71771d"
+  },
+  {
+    "baseTokenSymbol": "GIB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xde5a1250a172d9d01ea557e3286ccebab2ef5ba8"
+  },
+  {
+    "baseTokenSymbol": "MOON",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9ec6021aec19a555ce3c8e3367212d9812c9aa24"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa236278bec0e0677a48527340cfb567b4e6e9adc"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x019ba0325f1988213d448b3472fa1cf8d07618d7"
+  },
+  {
+    "baseTokenSymbol": "AIMX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xf115bdba888d0f54aa48b4593123c3f8800cc92e"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x619259f699839dd1498ffc22297044462483bd27"
+  },
+  {
+    "baseTokenSymbol": "FYN",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x76fa081e510f43ac8335efdb4db88c9ff1894413"
+  },
+  {
+    "baseTokenSymbol": "KTC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xcf42cecf094bea59bb285b86f27a7ffb2ec942ac"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xaa5ee78cf79c0ed939fcaaf7edf94ced176a2f2b"
+  },
+  {
+    "baseTokenSymbol": "axlUSDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6b7a1606558f586ffa1fad23a1ab84ccb9155b00"
+  },
+  {
+    "baseTokenSymbol": "IXT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x014ac2a53aa6fba4dcd93fde6d3c787b79a1a6e6"
+  },
+  {
+    "baseTokenSymbol": "SWCH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x4201507989a8ab6d3d328358e91fd6afc85c9594"
+  },
+  {
+    "baseTokenSymbol": "FYN",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xb46a13fd188976f8c3cd439ebfbf155ba443efd9"
+  },
+  {
+    "baseTokenSymbol": "UPO",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc1e49d1afacc0da4ff74a9a1ea7b2469dffc5659"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x33c4f0043e2e988b3c2e9c77e2c670efe709bfe3"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x79e4240e33c121402dfc9009de266356c91f241d"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8b810b68b9d85e8b68192c88bfcfd4458322577f"
+  },
+  {
+    "baseTokenSymbol": "BULL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa2c908a216d4d273e71fdb8567c4a8295717064d"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x10f21c9bd8128a29aa785ab2de0d044dcdd79436000200000000000000000059-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc42bf5cd16d9eb1e892b66bb32a3892dcb7bb75c"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xefa98fdf168f372e5e9e9b910fcdfd65856f3986"
+  },
+  {
+    "baseTokenSymbol": "VOXEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xbf3036c5c55bdb36ae505f96f4c40c92e782e9f6"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x95d2483d2a0fff034004f91c53d649623d993896"
+  },
+  {
+    "baseTokenSymbol": "FACTR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcb518d14589c27297b476892343950b2af041a4f"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x5bf44bb003efe05f711a14a189c0902d6626e919"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xda908c0bf14ad0b61ea5ebe671ac59b2ce091cbf"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x8929d3fea77398f64448c85015633c2d6472fb29"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xfe530931da161232ec76a7c3bea7d36cf3811a0d"
+  },
+  {
+    "baseTokenSymbol": "NAKA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x9eb792c780d3e3714f245c596c8c8993bf6fc605"
+  },
+  {
+    "baseTokenSymbol": "KLIMA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xba3b82585355ccd047a96b86aabe256d181c23d2"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf6422b997c7f54d1c6a6e103bcb1499eea0a7046"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7f9121b4f4e040fd066e9dc5c250cf9b4338d5bc"
+  },
+  {
+    "baseTokenSymbol": "fxSABAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x13840f430765ee56a1afc5b13c127c96708f060e"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x0312692e9cadd3ddaace2e112a4e36397bd2f18a"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xdb975b96828352880409e86d5ae93c23c924f812"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x19127998126b6c7d32d596ee15d32719b1789c8e000200000000000000000dbf-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x62c208d1c45fd8eef1d3263ba0a1403a25d9a9f3"
+  },
+  {
+    "baseTokenSymbol": "AEG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x53e9a5490bc6eb0f8a6338e85955f84484672571"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x052c9b8f41f3855225495e78532aaad0f22a925c"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x74d3c85df4dbd03c7c12f7649faa6457610e7604"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0a6c4588b7d8bd22cf120283b1fff953420c45f3"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x847b64f9d3a95e977d157866447a5c0a5dfa0ee5"
+  },
+  {
+    "baseTokenSymbol": "GONE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xbb19343a40d70010abe78014669223cf3c39df9b"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x63ca6ed3d390c725b7feb617badcab78a61038e8"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5d9d66ac0db91ec463fb3e9e5b1513dbff02fd0f"
+  },
+  {
+    "baseTokenSymbol": "CPLE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x16e7ca3eaaf7703b9724301e6fd3d4e2918fec59"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x642f28a89fa9d0fa30e664f71804bfdd7341d21f"
+  },
+  {
+    "baseTokenSymbol": "SEXY",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5f6145e961b4124c246f4e1c80afacfae1483266"
+  },
+  {
+    "baseTokenSymbol": "KONG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x444c29ee380d7a84a08adb8ae8671da6f0c0be05"
+  },
+  {
+    "baseTokenSymbol": "TXPT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa451ac008eb750e2d5e7d464f70a9838ff292b28"
+  },
+  {
+    "baseTokenSymbol": "MaticX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x05bfe97bf794a4db69d3059091f064ea0a5e538e"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe6ba22265aefe9dc392f544437acce2aedf8ef36"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xd32f3139a214034a0f9777c87ee0a064c1ff6ae2"
+  },
+  {
+    "baseTokenSymbol": "ROND",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x1a6f6af2864b1f059a2e070140e373d6e3aaa2a1"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9f1a8caf3c8e94e43aa64922d67dff4dc3e88a42"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x0f663c16dd7c65cf87edb9229464ca77aeea536b"
+  },
+  {
+    "baseTokenSymbol": "$CULO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xdbcdbd5e1cb36f2c7497b0eb55a847354debc51b"
+  },
+  {
+    "baseTokenSymbol": "SOL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf95ab46ec5c9fec3e40e8255ec7490095a8011ff"
+  },
+  {
+    "baseTokenSymbol": "BAL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x4fe1269a585b141f11c3e144158f9f8823c7c0e7"
+  },
+  {
+    "baseTokenSymbol": "MKF",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd5d3022d63b220609bb52842c1b47157e046f5ca"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xca6efa5704f1ae445e0ee24d9c3ddde34c5be1c2000200000000000000000dbd-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "NWS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe56372a61292ff10b84578f68d015abde8711e7e"
+  },
+  {
+    "baseTokenSymbol": "KPAPA",
+    "quotoTokenSymbol": "AIPEPE",
+    "pairContractAddress": "0xe404224954039af8d40309c1357c89245444b79e"
+  },
+  {
+    "baseTokenSymbol": "WGC",
+    "quotoTokenSymbol": "EURA",
+    "pairContractAddress": "0x2852029d9a7dbeca73d37b49681961036f8cbb6e"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x6baead5db7fee6d5c9f0ca07bb5038c4cd279f5c"
+  },
+  {
+    "baseTokenSymbol": "DAI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x59153f27eefe07e5ece4f9304ebba1da6f53ca88"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc2755915a85c6f6c1c0f3a86ac8c058f11caa9c9"
+  },
+  {
+    "baseTokenSymbol": "$CULO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x39e103e1a309fe5ea6e8e925b6978db10171e6f2"
+  },
+  {
+    "baseTokenSymbol": "NPM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0e3eaef09dfe55824a3cda7146a387af261d7824"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xb5bf6b58a64c070c9a95c43644a90b07ad03e0a7"
+  },
+  {
+    "baseTokenSymbol": "SNX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5cd1c9488f1ccc197cf75eb340db38d46ae523db"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x34965ba0ac2451a34a0471f04cca3f990b8dea27"
+  },
+  {
+    "baseTokenSymbol": "WIXS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf87b839077db0e5ea5bf8b6460c8413abe72bc2b"
+  },
+  {
+    "baseTokenSymbol": "RMV",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf1be8652c37ca822f99363c8e18ff1d4e8f45d82"
+  },
+  {
+    "baseTokenSymbol": "SYNTH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x54e71abd093b4640fef36f3319574e693d1e467e"
+  },
+  {
+    "baseTokenSymbol": "SHIB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5fb641de2663e8a94c9dea0a539817850d996e99"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x357faf5843c7fd7fb4e34fbeabdac16eabe8a5bc"
+  },
+  {
+    "baseTokenSymbol": "pointless",
+    "quotoTokenSymbol": "BONSAI",
+    "pairContractAddress": "0x2be9dde964b01d8e2d2afe152e4e78a33ee4097b"
+  },
+  {
+    "baseTokenSymbol": "EURA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x934fc18b73e51f247548ffe2d86108502b18037a"
+  },
+  {
+    "baseTokenSymbol": "STG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x190be4d73196ac630abeebaaf69fe77211d54dba"
+  },
+  {
+    "baseTokenSymbol": "JPYC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x286af3968aec55ec3acd463bf59edc7cbc04102e"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x33016df701b323c33cc027146c6a9e0997b2a923"
+  },
+  {
+    "baseTokenSymbol": "VDT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x7b633a1623ada872ebf52a60f0190a83a08af38d"
+  },
+  {
+    "baseTokenSymbol": "IUX",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5ce7c6533c6a74842386ba744b1278640460d6f8"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5874d4f1403ece204a2ee7066f6444a635d81dd1"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1f1e4c845183ef6d50e9609f16f6f9cae43bc9cb"
+  },
+  {
+    "baseTokenSymbol": "SWASH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa2907fb8c394b2278ac25499d655368aed69fb88"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xb035b6593fcf5ebff11fb16730c6bc023a61f9d3"
+  },
+  {
+    "baseTokenSymbol": "JUGNI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x330c4e8db11fac97f981979de6d83a911c753d9e"
+  },
+  {
+    "baseTokenSymbol": "GMT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb12104d57e907ff0ff944791bc00246297a8daca"
+  },
+  {
+    "baseTokenSymbol": "GNUS",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x45126b956401daaec92afba2a9953e14b16fb83f"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0297e37f1873d2dab4487aa67cd56b58e2f27875000100000000000000000002-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x19c5505638383337d2972ce68b493ad78e315147"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x772510189425ac63f9a5a5ef2fd0c7fda58cbfc7"
+  },
+  {
+    "baseTokenSymbol": "GLM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x04e2dc96afecdf72221882e1cee039cab4d443e0"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc6ba44891cd95efc3929a428242f97bd9b735eb1"
+  },
+  {
+    "baseTokenSymbol": "Bonk",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x88eb11f4b1b4781b4471b9fa36e4f017d8d900a8"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x849ec65748107aedc518dbc42961f358ea1361a7"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xfc4031c3b9d4bc6bfdd0b58afd01ef12717cf98b"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xeaf32b91b9024b57e21ce3e52b3484442f0abe16"
+  },
+  {
+    "baseTokenSymbol": "DATA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x44eb80e54a22c740c919607599a3bc46750a3b71"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc9f9f6e0d776eed0d53f96ba29247832e2c4d91d"
+  },
+  {
+    "baseTokenSymbol": "OSS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1ec9458bd254beee729fab330976e28ae1eb4815"
+  },
+  {
+    "baseTokenSymbol": "SOL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x019c29d5c97f8cbaa67013e2cf4b6506a5cf183a"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3c92bd9596e6aca8cfa29ec733ebe0c189bec1f3"
+  },
+  {
+    "baseTokenSymbol": "GRT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x31c832486573e25fe3c4f03d9c2c28c4a48e9d6f"
+  },
+  {
+    "baseTokenSymbol": "KONG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5eef75b8434582f45c05e4bdfbe8c1ec925020c3"
+  },
+  {
+    "baseTokenSymbol": "DRAM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x23b725a9973df1be7dd691f4f72e0886f9a55540"
+  },
+  {
+    "baseTokenSymbol": "STARV3",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x601bc44a0e690705b9877b47b3bb07dd34b41619"
+  },
+  {
+    "baseTokenSymbol": "STARV3",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb9e710def6dc69637e9b91dacef590fece97941f"
+  },
+  {
+    "baseTokenSymbol": "DRAM",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf7d22e1f88495c2910a03f1c7746ac190e8315b6"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3f5228d0e7d75467366be7de2c31d0d098ba2c23"
+  },
+  {
+    "baseTokenSymbol": "VDT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x082b4c31b8e5a78573e9c15f325706cfacd1b5c6"
+  },
+  {
+    "baseTokenSymbol": "VAI",
+    "quotoTokenSymbol": "SYNTH",
+    "pairContractAddress": "0x33d098edc0c548ac562662352a285f0430140428"
+  },
+  {
+    "baseTokenSymbol": "MEE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x7e00fdce3ef6d3de0650f98dff5d267cd51ca577"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1bd06b96dd42ada85fdd0795f3b4a79db914add5"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1366c529a133d4153211410126f12aa4e31aaac5"
+  },
+  {
+    "baseTokenSymbol": "NSDX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x56b8936a96cd5ee5c5837f385a19b4c2999fd74a"
+  },
+  {
+    "baseTokenSymbol": "USDV",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x125dd79232a16c557055d469258f5732e7b8b94b"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x25fb97799f80433e422f47e75173314e54dae174"
+  },
+  {
+    "baseTokenSymbol": "AEG",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2e5d26392cb11758278d3aa0fff08c4df90bdce3"
+  },
+  {
+    "baseTokenSymbol": "VCNT",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x853e4442fa0afb0fe784818dcfadd5d753bc00e9"
+  },
+  {
+    "baseTokenSymbol": "GEOD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xb372b5abdb7c2ab8ad9e614be9835a42d0009153"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x03cd191f589d12b0582a99808cf19851e468e6b500010000000000000000000a-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x597a9bc3b24c2a578ccb3aa2c2c62c39427c6a49"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6cf8654e85ab489ca7e70189046d507eba233613"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0x7b90ae8aacf98cb872e5f1cc8e729241c5b8e44d00020000000000000000065b-0x385eeac5cb85a38a9a07a70c73e0a3271cfb54a7-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "ASK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x37019815e5d8259ba3e71d20bba3dd6a7fe1c170"
+  },
+  {
+    "baseTokenSymbol": "AEG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc2ee865e17a067327f6507eea29a973911bbada9"
+  },
+  {
+    "baseTokenSymbol": "MHB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5901fd6caa1e8d12d8f71008e02ab7dcc51c6ad2"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x14ef96a0f7d738db906bdd5260e46aa47b1e6e45"
+  },
+  {
+    "baseTokenSymbol": "PIG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x98fbc58b86f17ece5388e6e6fc053cfd55903027"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x22177148e681a6ca5242c9888ace170ee7ec47bd"
+  },
+  {
+    "baseTokenSymbol": "CHAOS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb90a1c96c7b07d14f8737b78d894d630a48748b8"
+  },
+  {
+    "baseTokenSymbol": "SAND",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x369582d2010b6ed950b571f4101e3bb9b554876f"
+  },
+  {
+    "baseTokenSymbol": "FBX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x17b509b2b65b0d07b9e46bfc2ffe6c9c09a8e821"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf6b87181bf250af082272e3f448ec3238746ce3d"
+  },
+  {
+    "baseTokenSymbol": "WGC",
+    "quotoTokenSymbol": "XSGD",
+    "pairContractAddress": "0xbf6e16f3832e07ecbd64395163fb62cff7df6870"
+  },
+  {
+    "baseTokenSymbol": "TRADE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x362d0401ed74db25219b6d02ac1791cfe3542d68"
+  },
+  {
+    "baseTokenSymbol": "ALI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4b9bce8888bee8b252a7d599aa534c2fab9a07a5"
+  },
+  {
+    "baseTokenSymbol": "SMT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf699cdce5dd85fb0567b1a1da700318cc458a66d"
+  },
+  {
+    "baseTokenSymbol": "KPAPA",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x32be8c720aad385e908e661f1cb6db682deafbda"
+  },
+  {
+    "baseTokenSymbol": "WNT",
+    "quotoTokenSymbol": "STARV3",
+    "pairContractAddress": "0x3206f7cce5e3400c98bee8fe9b51527c5da479f9"
+  },
+  {
+    "baseTokenSymbol": "AI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x994099df72e8e07182a9575bcbf84ce20281503b"
+  },
+  {
+    "baseTokenSymbol": "BabyLoong",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd9bdfa276b75adad4be42ff7fac6a8f560ad21ee"
+  },
+  {
+    "baseTokenSymbol": "NEUY",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xabebc245a9a47166ecd10933d43817c8ef6fb825"
+  },
+  {
+    "baseTokenSymbol": "LFG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x252410eb4aa254fa53681b5c00ead14faa86c9d6"
+  },
+  {
+    "baseTokenSymbol": "PYR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x51bcaa89ddb84c4c077c8ba72303bf4c5cb991f4"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x6ff62bfb8c12109e8000935a6de54dad83a4f39f"
+  },
+  {
+    "baseTokenSymbol": "MKR",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd00877a0289e2b0a0f1af55c6140d90d4221101f"
+  },
+  {
+    "baseTokenSymbol": "WIFI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xcf0bb95967cd006f5eaa1463c9d710d1e1550a96"
+  },
+  {
+    "baseTokenSymbol": "GBL",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe0b2b83718400188528f914b9991ff3246fa009b"
+  },
+  {
+    "baseTokenSymbol": "EURe",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf0abd193b54bdd9387f89308975d9f714d948fc0"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x504e73e75e5e88500f632ffe130fc91fce1559da"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x4b1f1e2435a9c96f7330faea190ef6a7c8d70001"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc260f3c5a57caf193d1813d8fd0a02442073d6fa000100000000000000000d07-0x3c499c542cef5e3811e1192ce70d8cc03d5c3359-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xeda1094f59a4781456734e5d258b95e6be20b983"
+  },
+  {
+    "baseTokenSymbol": "KASTA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x56fcb902bee19a645f9607cd1e1c0737b6358feb"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xdc9232e2df177d7a12fdff6ecbab114e2231198d"
+  },
+  {
+    "baseTokenSymbol": "CHAMP",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x320a50f32fb9e20fe113573031132c89835e496c"
+  },
+  {
+    "baseTokenSymbol": "IQ",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x9f4360a2390321cb1cbff4cebeb4315d64ed3ac1"
+  },
+  {
+    "baseTokenSymbol": "tBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xaf16d97df951bb8b7d876ae93367ec835c4c11b0"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x1aae2bedfedb0bb1c07f599445fbb740033035fa"
+  },
+  {
+    "baseTokenSymbol": "DEFY",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xdd6131fff68d6a5831da7c72b9c20b46292300ca"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6d9e8dbb2779853db00418d4dcf96f3987cfc9d2"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb8dd18f9b7c3ad4bdd4b94cb819eda3bd4465119"
+  },
+  {
+    "baseTokenSymbol": "WOO",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x70294d7aa244bd342c536f9b502152564057162e"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x2e0ad6ffe323bb1594ead93c9f4b42d499763e8c"
+  },
+  {
+    "baseTokenSymbol": "KOM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x447016eec356e01eb62854cb1058c4553f864cce"
+  },
+  {
+    "baseTokenSymbol": "IOTX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1024e71e70c7c26f9f65d56587bb43ecad1491c4"
+  },
+  {
+    "baseTokenSymbol": "WOMBAT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7eb31b2192a4674c957cdd97d35e4fb87f6d75d7"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe43ab6540c0929ef29d216a34ab1f0eacc5c3825"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa5cabfc725dfa129f618d527e93702d10412f039"
+  },
+  {
+    "baseTokenSymbol": "DOGEAI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xbb5c2ea19b07cd8dea81ac5faa995812f1dee4cb"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3ab2ea242f9ce23837a183eaae7ba0bcce1f2ccb"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb3866eb993e1aef93f219c3da0a71c3f11becbf2"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0x1d7f2e4295981af5cc005d936ac437588b353596"
+  },
+  {
+    "baseTokenSymbol": "UPO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x61fe8202364deb02bfe28f6d749d168a334fde6b"
+  },
+  {
+    "baseTokenSymbol": "BCT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1e67124681b402064cd0abe8ed1b5c79d2e02f64"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfc2fc983a411c4b1e238f7eb949308cf0218c750"
+  },
+  {
+    "baseTokenSymbol": "$CULO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9dd391f34f2e21795617f3a8ef0d037d7abcda6c"
+  },
+  {
+    "baseTokenSymbol": "amWBTC",
+    "quotoTokenSymbol": "amWETH",
+    "pairContractAddress": "0x92215849c439e1f8612b6646060b4e3e5ef822cc-0x28424507fefb6f7f8e9d3860f56504e4e5f5f390-0x5c2ed810328349100a66b82b78a1791b101c9d61"
+  },
+  {
+    "baseTokenSymbol": "GRT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1ceda73c034218255f50ef8a2c282e6b4c301d60"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb1b38322578ff8bc501e22ad68b0e77db3e0fb1a"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9b5c71936670e9f1f36e63f03384de7e06e60d2a"
+  },
+  {
+    "baseTokenSymbol": "GET",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x55bc7d9e44b730c4a42b52c818c805476156d9c9"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x384d2094d0df788192043a1cbd200308dd60b068"
+  },
+  {
+    "baseTokenSymbol": "BAL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x64b6cd3a85b5902a267e953c6ac1dba376f0a999"
+  },
+  {
+    "baseTokenSymbol": "KPAPA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x84b40f6f0bd7cfec7e78cd9d6de1e9076c4f03f6"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf6a637525402643b0654a54bead2cb9a83c8b498"
+  },
+  {
+    "baseTokenSymbol": "BAG",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x395c9d53981606051d004961f021d8be5ae6c01e"
+  },
+  {
+    "baseTokenSymbol": "XNET",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf3bd3ef3280b2b406cfbe5dccd6e7162f848c8f0"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1e0aa3f6c3130294845b8e162d838e221d170016"
+  },
+  {
+    "baseTokenSymbol": "MVX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfb9caae5a5c0ab91f68542124c05d1efbb97d151"
+  },
+  {
+    "baseTokenSymbol": "PLA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x536a61e4644fc1932996d2bf1bba26b6efb120d2"
+  },
+  {
+    "baseTokenSymbol": "MV",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x690a87ed8972e451e755b8f2dc1fc2b28e3c6566"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd04934d47cbc46c535cbbee9238a7cfd8c215115"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd208168d2a512240eb82582205d94a0710bce4e7000100000000000000000038-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x2791bca1f2de4661ed88a30c99a7a9449aa84174"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8808b6e360686766025e9e95a19ceff5f1ea9abc"
+  },
+  {
+    "baseTokenSymbol": "TAMA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf1ea0aa49389743ec464200480724a4542b6f005"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5bb84cd4a6241b61cb88eb4e50b37a02c2f713ee"
+  },
+  {
+    "baseTokenSymbol": "XSGD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x9bcef8ddd75817e66e01a5af313c776c74319394"
+  },
+  {
+    "baseTokenSymbol": "BAL",
+    "quotoTokenSymbol": "TEL",
+    "pairContractAddress": "0xa0ef0f4f24662050b7e504d1015a8cd7d2a8a51f000200000000000000000dbc-0x9a71012b13ca4d3d0cdc72a177df3ef03b0e76a3-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb965c131f1c48d89b1760860b782d2acdf87273b"
+  },
+  {
+    "baseTokenSymbol": "FRAX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x091236a16952bc9e4bb817ffa7ab40263183f658"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x547fd24aa2ed09d86dac02e36b8ce84a59fd644f"
+  },
+  {
+    "baseTokenSymbol": "AGIX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1aec019d1a0e3a024fef822a5728940c1d12dcbe"
+  },
+  {
+    "baseTokenSymbol": "AURUM",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x91670a2a69554c61d814cd7f406d7793387e68ef"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x4646e8a5e1d14e2da01577822d6346c7883c6890"
+  },
+  {
+    "baseTokenSymbol": "ELON",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7ce77c761f1486ca926382c92fc438500f29344d"
+  },
+  {
+    "baseTokenSymbol": "mXEN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x97ffb2574257280e0fb2fa522345f0e81faae711"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf7024ff3cd59e1942b6de1770b296162fe97e6a1"
+  },
+  {
+    "baseTokenSymbol": "PYR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x941061770214613ba0ca3db9a700c39587bb89b6"
+  },
+  {
+    "baseTokenSymbol": "dQUICK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb8d00c66accdc01e78fd7957bf24050162916ae2"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xde83f8fba38bdc8c8bd91f867b4e928e5ff0ef08"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3c986748414a812e455dcd5418246b8fded5c369"
+  },
+  {
+    "baseTokenSymbol": "mOCEAN",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3af6c1224536c9627888cbf516acfb88ac4e036a"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x0a46b0712974f201bed15c2458a023ebed25ef4f"
+  },
+  {
+    "baseTokenSymbol": "CTF",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7926ff860c1593e2473f6e28062e5a46230a813c"
+  },
+  {
+    "baseTokenSymbol": "GNUS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd1140bc6fa612e4764982c65540c923a640de266"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "RETRO",
+    "pairContractAddress": "0xb47a07966ce6812702c0567d03725f1b37e27877"
+  },
+  {
+    "baseTokenSymbol": "VEXT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc98c9434dfb18300be98907a6c627468dbd69604"
+  },
+  {
+    "baseTokenSymbol": "SYN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8f685bfbf8278e5c630da812d54945543fab95ae"
+  },
+  {
+    "baseTokenSymbol": "SURE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1cedfb6819e3ce98ea0e7ea253e6866d7fcccc16"
+  },
+  {
+    "baseTokenSymbol": "HIME",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcd04294a2a8474783faededd9d5d21b5af5e1dc9"
+  },
+  {
+    "baseTokenSymbol": "BURP",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x296cd164ed967d95b876b483dcf149f5acf499bf"
+  },
+  {
+    "baseTokenSymbol": "SOL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x898386dd8756779a4ba4f1462891b92dd76b78ef"
+  },
+  {
+    "baseTokenSymbol": "AGC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xeecb8156850edebf91f98dd4fe6ed4ad6576cfde"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd9abecb39a5885d1e531ed3599adfed620e2fc8a"
+  },
+  {
+    "baseTokenSymbol": "EURT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xfa0c8c0b2f34070356eccfc3aabac173fb02f617"
+  },
+  {
+    "baseTokenSymbol": "NOTES",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa28e41c791338f46dd6f1714204df5e6c6661af2"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1e5bd2ab4c308396c06c182e1b7e7ba8b2935b83"
+  },
+  {
+    "baseTokenSymbol": "CTF",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5ff4e0ab9eaf1c4b9df31bd08a1b83536294721d"
+  },
+  {
+    "baseTokenSymbol": "SMT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x58d33b62e4c6f9d320a9e6fe9ffe85914e34f31b"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfe343675878100b344802a6763fd373fdeed07a4"
+  },
+  {
+    "baseTokenSymbol": "MKR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa8ba77a8ae1bfe564777dcc734894b74755dc2b1"
+  },
+  {
+    "baseTokenSymbol": "SNX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x6fc7f7959d57285a03bf7adab56c8aa951145b03"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe82635a105c520fd58e597181cbf754961d51e3e"
+  },
+  {
+    "baseTokenSymbol": "MAKERX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3ea34cfc9322273311f7843826a2581c4a00fd39"
+  },
+  {
+    "baseTokenSymbol": "WOMBAT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x20d4c6f341a7c87b1944d456d8674849ca1001ae"
+  },
+  {
+    "baseTokenSymbol": "NCT",
+    "quotoTokenSymbol": "KLIMA",
+    "pairContractAddress": "0xb2d0d5c86d933b0acefe9b95bec160d514d152e1"
+  },
+  {
+    "baseTokenSymbol": "ZED",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x374552804f7ca26c307c8d31f4cc0d9215c87f46"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xda792841adf22db0042189b8cfb032a3521f5f00"
+  },
+  {
+    "baseTokenSymbol": "MegaDoge",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xaadc4e03f5daccabdfdfd4c6173223c8720cd65c"
+  },
+  {
+    "baseTokenSymbol": "GEOD",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x5fe84b85ba7dea0fbc8c4571491aca80d97f5e01"
+  },
+  {
+    "baseTokenSymbol": "HOBBES",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcf8459452599530bddc54d1a11026f15df6cecd7"
+  },
+  {
+    "baseTokenSymbol": "BTC-S",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x47cdb07cc4f0078f9122ebb77b565dfebf26668b000100000000000000000e29-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xa147901a0bb2b6da6b9e10c69020285db7ecd0df"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x022df0b3341b3a0157eea97dd024a93f7496d631"
+  },
+  {
+    "baseTokenSymbol": "CHAOS",
+    "quotoTokenSymbol": "pointless",
+    "pairContractAddress": "0x425b6d297f23ac12be5da3b0b30459b68f4faa8c"
+  },
+  {
+    "baseTokenSymbol": "XSGD",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xb5a1fd804342cfb679bd8ada75718bc3ec43097e"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x5ca6ca6c3709e1e6cfe74a50cf6b2b6ba2dadd67"
+  },
+  {
+    "baseTokenSymbol": "VIS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xecf185d8114664e42dae0701eaff1a50a3613a05"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xf04adbf75cdfc5ed26eea4bbbb991db002036bdd"
+  },
+  {
+    "baseTokenSymbol": "GEOD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf0e36ede3f68bbada2c2a5689925ae10a129594a"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x59db5ea66958b19641b6891fc373b44b567ea15c"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xd97b32737ee66a6a93c5e9807da6679ac029815b"
+  },
+  {
+    "baseTokenSymbol": "ANKR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xae20515e3de8dbb002cab308fa3f9b6b118b6229"
+  },
+  {
+    "baseTokenSymbol": "JPYC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3fb956415db4ac34dde15d33c1831ab8a487c474"
+  },
+  {
+    "baseTokenSymbol": "ORB",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x2dab440dcf557e306ee47e288cf57ccd154e2f64"
+  },
+  {
+    "baseTokenSymbol": "WBNB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd2daecd1df4c4900b6eea49f331c89753048a02f"
+  },
+  {
+    "baseTokenSymbol": "WRLD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0581ef32b9393c5c282517282853267eed69621e"
+  },
+  {
+    "baseTokenSymbol": "WRLD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb3df7c04da826c7302f5ccaa849e0b016af07ffe"
+  },
+  {
+    "baseTokenSymbol": "FANX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x98f2cc8fdac7148879cae387ae32ca1e29224ec0"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xb5846453b67d0b4b4ce655930cf6e4129f4416d7"
+  },
+  {
+    "baseTokenSymbol": "PEPED",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xffc9318a01136970fac6a291bb604bb25676068e"
+  },
+  {
+    "baseTokenSymbol": "WELT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x55e49f32fbba12aa360eec55200dafd1ac47aaed"
+  },
+  {
+    "baseTokenSymbol": "MASK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x253d637068fbf11b18d0f2a1bf3b167d37802687"
+  },
+  {
+    "baseTokenSymbol": "DIMO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x29293a0429296efe87d7ba39c662029407e38f46"
+  },
+  {
+    "baseTokenSymbol": "TRADE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x95abca1339dd008ec70f2f71c7f1b024ae3a9232"
+  },
+  {
+    "baseTokenSymbol": "METAL",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x10d3a0d5ea2607303345113f7e4cd53f27b1b939"
+  },
+  {
+    "baseTokenSymbol": "XNET",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xb8f2686e2c3b935bdc86634b711e68a7fb660ef7"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1b0585fc8195fc04a46a365e670024dfb63a960c"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x07a0e5cc33f3f28cf655d7a76334d0b1bab5b704"
+  },
+  {
+    "baseTokenSymbol": "TRADE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x6777dbf38f67b448174412baaf21f38e058b1f4b"
+  },
+  {
+    "baseTokenSymbol": "DMT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x42d5437885e9c6bbe1d86a24185b7d6e88bdb9f7"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x60e70705b52a4a5bdc1d8614426ba5016a68ab38"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xe62ec2e799305e0d367b0cc3ee2cda135bf89816"
+  },
+  {
+    "baseTokenSymbol": "TAJCoin",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x73e7e55d83077940148df5164adf0e859e00ca76"
+  },
+  {
+    "baseTokenSymbol": "crvUSDBTCETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7bbc0e92505b485aeb3e82e828cb505daf1e50c6-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xdad97f7713ae9437fa9249920ec8507e5fbb23d3"
+  },
+  {
+    "baseTokenSymbol": "jCHF",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x439e6a13a5ce7fdca2cc03bf31fb631b3f5ef157"
+  },
+  {
+    "baseTokenSymbol": "FLAME",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x27bb3fdfac9109d0b541a401717bf45ed6f56de8"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x160532d2536175d65c03b97b0630a9802c274dad"
+  },
+  {
+    "baseTokenSymbol": "TAIWAN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5349a396b07850b5852433d5bfeed7e5b112e5c5"
+  },
+  {
+    "baseTokenSymbol": "FANX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x92d648553c89716ac01b0b3f7ba1894bcc6b5fa4"
+  },
+  {
+    "baseTokenSymbol": "BTC.b",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x444e232ea1ac80cf078fe2fb36be4c2ec9d100a4"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0xbedee6a7c572aa855a0c84d2f504311d482862f4"
+  },
+  {
+    "baseTokenSymbol": "TOTEM",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3dc15d2ab3d2eb9f2af55dfbcf62caf2876c6261"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x17f1ef81707811ea15d9ee7c741179bbe2a63887000100000000000000000799-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xc2132d05d31c914a87c6611c10748aeb04b58e8f"
+  },
+  {
+    "baseTokenSymbol": "BLOK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1a317c64fa48ee330e8abe0ad6dce3a83ad6648d"
+  },
+  {
+    "baseTokenSymbol": "MANA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x56845fd95c766ecb0ab450fe2d105a19440a6e35"
+  },
+  {
+    "baseTokenSymbol": "KASTA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x4deb2d750b790f2a1a81ed51d9694675ae8628b8"
+  },
+  {
+    "baseTokenSymbol": "RMV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xafc262f7f83f94f9834fd2b2bffe0f105bcfa2ea"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x7b3e67e63906d8576466c2f48158a30be0a9e36c"
+  },
+  {
+    "baseTokenSymbol": "EURA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x82a54e66c05fcd555adae593848a4257c9e51ad9"
+  },
+  {
+    "baseTokenSymbol": "KNIGHT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x7f7c12acec546cdceb028cc5b57f7aa2d91f0887"
+  },
+  {
+    "baseTokenSymbol": "ORBS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xb2b6d423e535b57aad06e9866803b95fb66152ea"
+  },
+  {
+    "baseTokenSymbol": "DG",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xa86e9bef477a0824159028c2e60aeebfaa2e60fa"
+  },
+  {
+    "baseTokenSymbol": "WIFI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xf6f56ad7655945319ec2c9b4a13f231b9b94a116"
+  },
+  {
+    "baseTokenSymbol": "CPLE",
+    "quotoTokenSymbol": "KTC",
+    "pairContractAddress": "0x598e3dd20e99d4afd929fb7dc7f57dfc622bae80"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x4a35582a710e1f4b2030a3f826da20bfb6703c09"
+  },
+  {
+    "baseTokenSymbol": "MNI",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x404bd27b739ea4cfd294ce8ad043301ea8eae841"
+  },
+  {
+    "baseTokenSymbol": "wstETH",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xff69201019e25e3f8f3180fabdb58d60afed9a1d"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7d88d931504d04bfbee6f9745297a93063cab24c"
+  },
+  {
+    "baseTokenSymbol": "crvUSD",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa70af99bff6b168327f9d1480e29173e757c7904-0xc2132d05d31c914a87c6611c10748aeb04b58e8f-0xc4ce1d6f5d98d65ee25cf85e9f2e9dcfee6cb5d6"
+  },
+  {
+    "baseTokenSymbol": "USD-S",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x47cdb07cc4f0078f9122ebb77b565dfebf26668b000100000000000000000e29-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x7bf44c2be2b9bab23cea3e071a14d93df9cdefaf"
+  },
+  {
+    "baseTokenSymbol": "BLOK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x81961a1bccb9ddcb3608435339fa5028c20a10ed"
+  },
+  {
+    "baseTokenSymbol": "LIME",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x845bd6d127d5cfe5fa515fe5f31ffa30da4ff9ac"
+  },
+  {
+    "baseTokenSymbol": "RUBBER",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x48bf4947c1f3b648ec4f62696d9f83eaaf23e515"
+  },
+  {
+    "baseTokenSymbol": "JPYC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x34248ea1560a7e8d02066833462ac5ec2d032bb3"
+  },
+  {
+    "baseTokenSymbol": "CRETA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2470e01e59a044184c8e4957827f79b1a051bfa4"
+  },
+  {
+    "baseTokenSymbol": "BCT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x32e228a6086c684f1391c0935cb34c296e0dd9cb"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x67e708986a809acefde16f2417fa5701241e3935"
+  },
+  {
+    "baseTokenSymbol": "AVTM",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x4a35bed37c92279d3c73a0f641801b632e7da328"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x4953593c5706534719a9404cec8542be97c31a99"
+  },
+  {
+    "baseTokenSymbol": "NAKA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x1e0238b38e78e4854dad6030fe5b7b3ba4021ad2"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x55f5f2bb12a818741b822e9311929adf062ab6b0"
+  },
+  {
+    "baseTokenSymbol": "GEOD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6b5aa9fb0beb9bcda2b0f76bb2174041d326e3dd"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x74d23f21f780ca26b47db16b0504f2e3832b9321"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2813d43463c374a680f235c428fb1d7f08de0b69"
+  },
+  {
+    "baseTokenSymbol": "BCT",
+    "quotoTokenSymbol": "KLIMA",
+    "pairContractAddress": "0x9803c7ae526049210a1725f7487af26fe2c24614"
+  },
+  {
+    "baseTokenSymbol": "GHST",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe380271b112da3517ed1c48ac8e6d7afd2f23175"
+  },
+  {
+    "baseTokenSymbol": "FIRE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x496b7c93f87b72a3aa151460a97b12d9f018ac84"
+  },
+  {
+    "baseTokenSymbol": "STARV3",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xa55035846118c8bc19e1c238a6d70f48d5998075"
+  },
+  {
+    "baseTokenSymbol": "CIOTX",
+    "quotoTokenSymbol": "IOTX",
+    "pairContractAddress": "0x46cf692b24c7492faf3f0424326a9f24da1d61ce"
+  },
+  {
+    "baseTokenSymbol": "ALGB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x85022a7a6d11e7f7d2dec6a9e52f90e82b116d0e"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x9a72fc3fb9e99087d2eae500355e7902c763f9b3"
+  },
+  {
+    "baseTokenSymbol": "BITS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x8b0df64a4b2a1542741b1204b827c7a61816505d"
+  },
+  {
+    "baseTokenSymbol": "NEUY",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x72d6021170f608a40d2df1a582afa92e5ea8c776"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xa789324e64268c5385ea7678435fa83532705b0f"
+  },
+  {
+    "baseTokenSymbol": "VCHF",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x32cc63ffeccb7c0508d64e4d37145313cc053b27000200000000000000000cb4-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xcdb3867935247049e87c38ea270edd305d84c9ae"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc7d8b9c270d0e31a6a0cf4496fe019766be42e15"
+  },
+  {
+    "baseTokenSymbol": "MYST",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x7e2eaa9514c7a56b4d556ff0d1009cb9c7f2b89d"
+  },
+  {
+    "baseTokenSymbol": "EURe",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x2f94a4349706e33b6e77c4d9f1ac56a2cde02518"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa11cc998c83547fa007d8b4a93a098cc4af77684000100000000000000000e38-0x3c499c542cef5e3811e1192ce70d8cc03d5c3359-0x7ceb23fd6bc0add59e62ac25578270cff1b9f619"
+  },
+  {
+    "baseTokenSymbol": "ECLD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2cc281e92e4ea723c1385d61438a39a7a03d72ce"
+  },
+  {
+    "baseTokenSymbol": "ADS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x85ba262be13329a2db5acf9aa46ac2345b5df4ff"
+  },
+  {
+    "baseTokenSymbol": "OMNI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2385b2be5b0005df8e23cf695a83b400b10e717e"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd525641c26f426d35c39fe204071049f1c8e28a0"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfc99d1c02d27de07dfe0dcd878cde86ee59c5f6b"
+  },
+  {
+    "baseTokenSymbol": "DIMO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x41e64a5bc929fa8e6a9c8d7e3b81a13b21ff3045"
+  },
+  {
+    "baseTokenSymbol": "LINK",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x0c61d1e9bbec03ca9d1ca2db0c94fa08ac91ad5a"
+  },
+  {
+    "baseTokenSymbol": "mOCEAN",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3aad0259d02cceb09c169148c3177927c1c818b7"
+  },
+  {
+    "baseTokenSymbol": "FEAR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0e50bb003baf60b4cd819a8b633847997d6e74a5"
+  },
+  {
+    "baseTokenSymbol": "JMPT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x502d21575b29bb4a1ad590c1e3b069c5cf768f7a"
+  },
+  {
+    "baseTokenSymbol": "tBTC",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xb38d0d2cb0a26942c0e29bc5c8896157c639e5f4"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x250b28d1d75ceb1732c16b6480017d8a9f6a6d2e"
+  },
+  {
+    "baseTokenSymbol": "IBS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcbfece21cfabc9a2ce92642a3394b6d6abe6825f"
+  },
+  {
+    "baseTokenSymbol": "jCHF",
+    "quotoTokenSymbol": "VCHF",
+    "pairContractAddress": "0x70ff0078d55ce9c1a0e668f35eb4400a4300122d000000000000000000000beb-0xbd1463f02f61676d53fd183c2b19282bff93d099-0xcdb3867935247049e87c38ea270edd305d84c9ae"
+  },
+  {
+    "baseTokenSymbol": "BRLA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x63610c63dc3c83f38dd30de247c7d29b8a13518b"
+  },
+  {
+    "baseTokenSymbol": "CBY",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x359f08e2cd42e705fbb6fb18824d5fcb698d6f32"
+  },
+  {
+    "baseTokenSymbol": "BCUT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xf03fd7d297b8a6dc4676afe8f8d5f1070ce730e1"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x6c6d5501138258dde5bc4fe51bc9bf422c021f9a"
+  },
+  {
+    "baseTokenSymbol": "wstETH",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x370404a2a57edfbeaf16dc8ef8e2d1b0a2a9da15"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0554059d42e26f35cc958581c71fdfd92405d02f"
+  },
+  {
+    "baseTokenSymbol": "FANX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x6c14c5b643bff19fbc612128069709bcad2f89c6"
+  },
+  {
+    "baseTokenSymbol": "PPOK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf9de598228aabc21f6bcc06b34cd158c7e6f9699"
+  },
+  {
+    "baseTokenSymbol": "CONE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1923114924fb259858519256c3b5860e91932dd9"
+  },
+  {
+    "baseTokenSymbol": "GLM",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd64fb39a5681908ad488b487d65f5d8479cb235c"
+  },
+  {
+    "baseTokenSymbol": "GLQ",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x9bd48f2a1ed9ef9dca022c073d25d2da3a26e595"
+  },
+  {
+    "baseTokenSymbol": "gOHM",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1549e0e8127d380080aab448b82d280433ce4030"
+  },
+  {
+    "baseTokenSymbol": "MaticX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcd78a20c597e367a4e478a2411ceb790604d7c8f000000000000000000000c22-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xfa68fb4628dff1028cfec22b4162fccd0d45efb6"
+  },
+  {
+    "baseTokenSymbol": "USDV",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x82ec701f7b2eed867c560bbe8c183cd1dc4a0805"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3e31cff73585a82c61a36625cbfdb850e2f9ad45"
+  },
+  {
+    "baseTokenSymbol": "AVAX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xeb477ae74774b697b5d515ef8ca09e24fee413b5"
+  },
+  {
+    "baseTokenSymbol": "tBTC",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x488d1b74d4b36da3c8909ca88df64e4196b0497a"
+  },
+  {
+    "baseTokenSymbol": "SHIB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb4b4d381d96bc60e59dbdc2b6210f5e2f8913be5"
+  },
+  {
+    "baseTokenSymbol": "SHIB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x399c01cd004866c0f3280892bac9aab8eb0805ca"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa0f330f5fc47ee7a3297dbd6be6fe60cd0346b26"
+  },
+  {
+    "baseTokenSymbol": "SOL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xbbb94518c92bb24adec2175353ae4c62a023c34a"
+  },
+  {
+    "baseTokenSymbol": "XNET",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x054c834ce55ee68c7015a371ea5f05f1740cc964"
+  },
+  {
+    "baseTokenSymbol": "BONSAI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xad9688dff952bb4ba26a55706077a09f1badbbca"
+  },
+  {
+    "baseTokenSymbol": "NCT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa2804549aa248796507a98adccbcfefa87f674e7"
+  },
+  {
+    "baseTokenSymbol": "POLX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xee321334ea2eacb78f04904ac4733cd301f53c6a"
+  },
+  {
+    "baseTokenSymbol": "AWT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x0f06cfe2f3e804d925a428228357e8bdd02a01bc"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x7feadb5714ebe66d155205a8e545f33406fb8923"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xde2d1fd2e8238aba80a5b80c7262e4833d92f624"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xea8a6f1e5d53c89a00718b7ecdcef70592a4b3f2"
+  },
+  {
+    "baseTokenSymbol": "LIME",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xdcb0c125df19598501427c28e7991564504c947b"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x38766867c0ee0bd530777f5f19b0d0d28d270ab8"
+  },
+  {
+    "baseTokenSymbol": "Olaf",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x44759c34a5c31a69d63248ecbaf5292574d26bf2"
+  },
+  {
+    "baseTokenSymbol": "KOM",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0x082b58350a04d8d38b4bcae003bb1191b9aae565"
+  },
+  {
+    "baseTokenSymbol": "BLOK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd59898d9c951e36f7ee8782f137db919a8043429"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xff5713fdbad797b81539b5f9766859d4e050a6cc"
+  },
+  {
+    "baseTokenSymbol": "SAND",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xb8b0d7f998e30582c0a87290986148ecdc39d9ee"
+  },
+  {
+    "baseTokenSymbol": "ZIG",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x8da3083e2f208344d8b6d5784c5d2c3cc6f95ac3"
+  },
+  {
+    "baseTokenSymbol": "dQUICK",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0x194257104fabfd9f48bd01bd71a719637b4bbfa9"
+  },
+  {
+    "baseTokenSymbol": "AKRE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8a5cb71f3ec33ad73d9318841a86b39aa5e77797"
+  },
+  {
+    "baseTokenSymbol": "YPRED",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf623b80ad6c713083047284e5f8f0f8356ea9561"
+  },
+  {
+    "baseTokenSymbol": "EURA",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc2cb03a819f785bd8eb8d628bad41cd7c1c71f4b"
+  },
+  {
+    "baseTokenSymbol": "DST",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9ac431aa4a30f8881d01ea0ab648208aa5b842d2"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf339b93b1d05631d9031d17b6de83b6ca7368ff5"
+  },
+  {
+    "baseTokenSymbol": "MVI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x4642dafc5281ba5a8d35b2896e0d925b23c6883c"
+  },
+  {
+    "baseTokenSymbol": "GET",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x7814d9a723844ec8a62af3c28ff9dd7c895c1f24"
+  },
+  {
+    "baseTokenSymbol": "MMF",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd15eb8710e28c23993968e671807d572189cc86e"
+  },
+  {
+    "baseTokenSymbol": "EURT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xdd386c1b285626770e7f6eff0225ecfb97a2b599"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x568250ab82d9688a6494df97f078c621605c8cbd"
+  },
+  {
+    "baseTokenSymbol": "MUTANT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x988a3c4779f71fad641b811f3eaabf1547461c1b"
+  },
+  {
+    "baseTokenSymbol": "SOULS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x8659104da7b20c7b7ae42fe3d20ec6721a6b3b57"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf823432be37875d0539642854673ccb1fb59b265"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x450918694c49df24092dba12d0b58b7a44ebf07b"
+  },
+  {
+    "baseTokenSymbol": "WOO",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9a41f05ef5d75992f652b6ffff067a5c4498005b"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x6e53cb6942e518376e9e763554db1a45ddcd25c4"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x50263faafabcae4b005780648dab62826752c78d"
+  },
+  {
+    "baseTokenSymbol": "X",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6a190e8f0d94a1681fbe2645d3f70571c0163348"
+  },
+  {
+    "baseTokenSymbol": "GONE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8cdd01188acd409b06447ac71fd95edde7277768"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x64c01d2b748e5deba661ce58393e6ee0e151a1ee"
+  },
+  {
+    "baseTokenSymbol": "NEAR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x35140e275bbabcfd1ca4177c0f2e82ca00e22974"
+  },
+  {
+    "baseTokenSymbol": "ZED",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x48b166fbce7791adb380137a3ad4fc7c7e8eb166"
+  },
+  {
+    "baseTokenSymbol": "SUPER",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x0712323f8451cf7acc1141083baa60cc70dc32a8"
+  },
+  {
+    "baseTokenSymbol": "EURA",
+    "quotoTokenSymbol": "EURe",
+    "pairContractAddress": "0x6918673fb75063f873a3778fa67a3cb8bda86021"
+  },
+  {
+    "baseTokenSymbol": "OSS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xcfc993705b783fd4441b2da4d6d39ba33fcad328"
+  },
+  {
+    "baseTokenSymbol": "GRT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x9cce7ab3070fb663bc443959a454aa1993a297e7"
+  },
+  {
+    "baseTokenSymbol": "NEUY",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x5ce5c251d66e31e603d4c98c020c5df87c3146be"
+  },
+  {
+    "baseTokenSymbol": "JPYC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x59377dbd9f550568540cae0b21412bee1cc3f439"
+  },
+  {
+    "baseTokenSymbol": "SANTA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe080931310e33209a092a417448fbe97b077db8a"
+  },
+  {
+    "baseTokenSymbol": "GONE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x19e4c89e983f5827e353ca0e8a0d6d26e703a8df"
+  },
+  {
+    "baseTokenSymbol": "LDO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd846650973fca7283a90e613768c2e1e00057474"
+  },
+  {
+    "baseTokenSymbol": "GEOD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x397b664c282c9677e28d82a10768e8f112462387"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xa56796f13566c515471a2fbbab731f88ce5de428"
+  },
+  {
+    "baseTokenSymbol": "SNX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1807cac8576468d96a09a2c04fbdf6fdf0ed2a1d"
+  },
+  {
+    "baseTokenSymbol": "OSS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x52a955dafb33e897286b4464389def6408d53565"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x0f73e719a76947752e4b26a2c3fc80a580e68fb4"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x35394eed0be676ec6470fe6531dad809265310ff"
+  },
+  {
+    "baseTokenSymbol": "RBW",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3a1ea4bb016aea51c88eb768b6a4557c48b6cc18"
+  },
+  {
+    "baseTokenSymbol": "TOWER",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc74e7a5cdbf0c916d5bffa7b6bddd43ab46e72ea"
+  },
+  {
+    "baseTokenSymbol": "OPN",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe8142548bf0883b45c0a42d75432854e38c6fe95"
+  },
+  {
+    "baseTokenSymbol": "EURe",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x368a930b71326e3f640df36378d931dbe3d03746"
+  },
+  {
+    "baseTokenSymbol": "PAXG",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x211e6c0eecca7e5d8dd45dc08be5d14516afc382"
+  },
+  {
+    "baseTokenSymbol": "WOMBAT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xaf835698673655e9910de8398df6c5238f5d3aeb"
+  },
+  {
+    "baseTokenSymbol": "LCD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xaab5254e17380511887aaba7e96a5339a519e26a"
+  },
+  {
+    "baseTokenSymbol": "FRAX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xbeaf7156ba07c3df8fac42e90188c5a752470db7"
+  },
+  {
+    "baseTokenSymbol": "DCOIN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xabbd57d6fbe666218bbcb0a0d7c763085ab0846f"
+  },
+  {
+    "baseTokenSymbol": "pointless",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x5e1c8e310a69f5f083c9cc2ec48d21ddee263814"
+  },
+  {
+    "baseTokenSymbol": "BOSON",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc7ed6c48ce8894d63b58c39fc2056963a3c545ab"
+  },
+  {
+    "baseTokenSymbol": "MMF",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x8ab47799cb0d49aeb9e3a47c369813a3a3236790"
+  },
+  {
+    "baseTokenSymbol": "SOLVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf9ab47f18146b31be8650613b9dd29ef4d4aa749"
+  },
+  {
+    "baseTokenSymbol": "SPONGE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa01f64fa1b923dd9c5c7618b39a6ba8098a88863"
+  },
+  {
+    "baseTokenSymbol": "ODIN",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x9c7bffea755b759da5aaa60d58161d2a66201b89"
+  },
+  {
+    "baseTokenSymbol": "NEX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc50b955731d1c9e7271323fd3cc86d7471431690"
+  },
+  {
+    "baseTokenSymbol": "jCHF",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x95697b1b83e0f28017158bf2a2adc6ba991088ec"
+  },
+  {
+    "baseTokenSymbol": "MaticX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9aa18301055091e9da7c57b81633632fa33b9a80"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "TEL",
+    "pairContractAddress": "0xe88e24f49338f974b528ace10350ac4576c5c8a1"
+  },
+  {
+    "baseTokenSymbol": "FROTH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4cebdba7ad7cbd8cd17bd133d7843ee85d459dfb"
+  },
+  {
+    "baseTokenSymbol": "WIFI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x6dc111d820b81c5669ba2bdb7074b8a937c923c0"
+  },
+  {
+    "baseTokenSymbol": "jEUR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa1219dbe76eecbf7571fed6b020dd9154396b70e"
+  },
+  {
+    "baseTokenSymbol": "NCT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xdb995f975f1bfc3b2157495c47e4efb31196b2ca"
+  },
+  {
+    "baseTokenSymbol": "FUD",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xfec232cc6f0f3aeb2f81b2787a9bc9f6fc72ea5c"
+  },
+  {
+    "baseTokenSymbol": "KEK",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xbfad162775ebfb9988db3f24ef28ca6bc2fb92f0"
+  },
+  {
+    "baseTokenSymbol": "BLACKCROC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf4e38c1f55d7e47879a8befdb6a2e8e217059d46"
+  },
+  {
+    "baseTokenSymbol": "CBY",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x47726fe42eabe519437336ce5ddaf4901951dd6a"
+  },
+  {
+    "baseTokenSymbol": "0xBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x87fe0aa4a9e6aa4da027146573d7155cbea6e2c9"
+  },
+  {
+    "baseTokenSymbol": "LOONG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x21cbcee206830a8589e0fcf41bce08f7f4d82951"
+  },
+  {
+    "baseTokenSymbol": "wstETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x91bca6cbc144c2fd843534523eaa5e34686a9b19"
+  },
+  {
+    "baseTokenSymbol": "EURT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x74e7d48406c1d608d06668d40fa8c29fed1f2b5a"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x7f567ce133b0b69458fc318af06eee27642865be"
+  },
+  {
+    "baseTokenSymbol": "MANA",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xc48ae82ca34c63887b975f20aba91a38f2a900b8"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xee95696f77693af4f9b93850a9f48b4ad8e7a30a"
+  },
+  {
+    "baseTokenSymbol": "wstETH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3654e293a599953044ac5f6e1e1a45ee749d0d0f"
+  },
+  {
+    "baseTokenSymbol": "YUP",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfe8bacb45a5ce5cf0746f33d3a792c98fbd358e0"
+  },
+  {
+    "baseTokenSymbol": "FOMO",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0x641ca8d96b01db1e14a5fba16bc1e5e508a45f2b"
+  },
+  {
+    "baseTokenSymbol": "ELECTRIC",
+    "quotoTokenSymbol": "pointless",
+    "pairContractAddress": "0x0263543e55c067e8248b4df5e37bcbeb6f50dba5"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf099b7c3bd5a221aa34cb83004a50d66b0189ad0000100000000000000000036-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xdf7837de1f2fa4631d716cf2502f8b230f1dcc32"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x960fc6489c9b44da6ba330883dc1898b75a7b27b"
+  },
+  {
+    "baseTokenSymbol": "MYST",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x54b7707579df82b3ca2079b415c4c2ff77463154"
+  },
+  {
+    "baseTokenSymbol": "IXT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8fcb93c0d9fa361c57c1d31bbf1c4d8c61af7d3d"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2d623c33673248e95c7a1c26ae7065eb7a7ac0ea"
+  },
+  {
+    "baseTokenSymbol": "ICNX",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3e70c873d2bd55c685f42c76b01b555d00a4b26f"
+  },
+  {
+    "baseTokenSymbol": "crvUSDBTCETH",
+    "quotoTokenSymbol": "CRV",
+    "pairContractAddress": "0xc7c939a474cb10eb837894d1ed1a77c61b268fa7-0x172370d5cd63279efa6d502dab29171933a610af-0xdad97f7713ae9437fa9249920ec8507e5fbb23d3"
+  },
+  {
+    "baseTokenSymbol": "MVX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xa649040d1a13376ac0c4bcccb587963fb7961095"
+  },
+  {
+    "baseTokenSymbol": "AMKT",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xe98ad3887bfd723dccf2992c9b2e36247f92a7df"
+  },
+  {
+    "baseTokenSymbol": "HEX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe7f8e0281d9c0e11bb396cd105ddf58555b737d2"
+  },
+  {
+    "baseTokenSymbol": "OM",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0xdfa81e266ff54a7d9d26c5083f9631e685d833d7"
+  },
+  {
+    "baseTokenSymbol": "AUDT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xcbdc21b902d0613061e7ec05b49348d887214da7"
+  },
+  {
+    "baseTokenSymbol": "YGG",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd4659f8ef37507099130a94bccda70b068bc5967"
+  },
+  {
+    "baseTokenSymbol": "MIM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x99799d0e96d4e436f4b8d2e125f0b1ce8e1770a7"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf0ad209e2e969eaaa8c882aac71f02d8a047d5c2000200000000000000000b49-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x3a58a54c066fdc0f2d55fc9c89f0415c92ebf3c4"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xdb0101be2132408e65b30246aa662e4d6f49599c"
+  },
+  {
+    "baseTokenSymbol": "SNX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x64724747ff47e08e0437f434f9747a309528c90b"
+  },
+  {
+    "baseTokenSymbol": "ALPHA",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xc765eca0ad3fd27779d36d18e32552bd7e26fd7b"
+  },
+  {
+    "baseTokenSymbol": "ELON",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x13305f843e66f7cc7f9cb1bbc40dabee7086d1f8"
+  },
+  {
+    "baseTokenSymbol": "EURe",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x311647b3028c645e89a6505cd93ad90a86e90727"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3836f6398b8da59486b66e9332de188520d55ea4"
+  },
+  {
+    "baseTokenSymbol": "DITEX",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe11fd8b2f3f9cc5e59f711caf8671f2999dfde2c"
+  },
+  {
+    "baseTokenSymbol": "PCT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xdf9549017071b88a5b9a7252f875632bfdbb7fc7"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x8c26252b14f9b071585b81b240c4ae2176e8cd3c"
+  },
+  {
+    "baseTokenSymbol": "MVX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x30f5c777ab316e6878d2b71a32274e4c2842327a"
+  },
+  {
+    "baseTokenSymbol": "GLM",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x7caac644722316101807e0d55f838f7851a97031"
+  },
+  {
+    "baseTokenSymbol": "PYR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x30fe5e402139925634430eb88e9c209e4a2d6dec"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x396e655c309676caf0acf4607a868e0cded876db"
+  },
+  {
+    "baseTokenSymbol": "UPO",
+    "quotoTokenSymbol": "STARV3",
+    "pairContractAddress": "0xb93fff7c7899b6151b263fb24255c1c3bf804e87"
+  },
+  {
+    "baseTokenSymbol": "DST",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x070dc997806c4e5054fac2cfa6eb290414783d73"
+  },
+  {
+    "baseTokenSymbol": "BANANA",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xdee9dc02c517866d33a9db1453b3867d61a24f3f"
+  },
+  {
+    "baseTokenSymbol": "$CULO",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0xd7aa18398ae27bdefb5a178a440a1df984af867d"
+  },
+  {
+    "baseTokenSymbol": "SOIL",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3c7271a4e0f9221605017fbb021926944ab8b6fb"
+  },
+  {
+    "baseTokenSymbol": "liveRetro",
+    "quotoTokenSymbol": "RETRO",
+    "pairContractAddress": "0x597803b877deb663c1eb9eadfa125201bbf0e0e9-0xbfa35599c7aebb0dace9b5aa3ca5f2a79624d8eb-0xcaaf554900e33ae5dbc66ae9f8adc3049b7d31db"
+  },
+  {
+    "baseTokenSymbol": "DCI",
+    "quotoTokenSymbol": "wstETH",
+    "pairContractAddress": "0x4fafc63fb9c58a8ab011abb613ac2081136d185c"
+  },
+  {
+    "baseTokenSymbol": "AVAX",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x1274de0de2e9d9b1d0e06313c0e5edd01cc335ef"
+  },
+  {
+    "baseTokenSymbol": "BTCpx",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x6d61f4a857700d51bfc6ad71d3596e3c8f3191df"
+  },
+  {
+    "baseTokenSymbol": "REVV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x70bac420150c6481cfedadc0ef0ee509acad2f4e"
+  },
+  {
+    "baseTokenSymbol": "ACE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1de0365abf5fc33450ac77e50070defb1eae1dd7"
+  },
+  {
+    "baseTokenSymbol": "USDR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd17cb0f162f133e339c0bbfc18c36c357e681d6b"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "LINK",
+    "pairContractAddress": "0x7761c7233924c3d72f27fae6a81b074c0152e03a"
+  },
+  {
+    "baseTokenSymbol": "DIMO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xd48cb7ad6a0e2137ea81803c63d2863206ce4700"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8531c4e29491fe6e5e87af6054fc20fccf0b4290"
+  },
+  {
+    "baseTokenSymbol": "JPYC",
+    "quotoTokenSymbol": "ORBS",
+    "pairContractAddress": "0xd01c074c78e9647a5ddae2648f1a089b98d5380a"
+  },
+  {
+    "baseTokenSymbol": "SOL",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0xe6dee0e205d2fdb71d38b45e4e6c1ee03a478f3e"
+  },
+  {
+    "baseTokenSymbol": "THX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7ac75cc36644ba7d95fc44577433dcf31ac6f83a"
+  },
+  {
+    "baseTokenSymbol": "USD-S",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0a59a33811dcab38e728a557b0f2bbcf8f0484d1"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x683e310c5d675e896028dbc84e7a674e12341590"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "LINK",
+    "pairContractAddress": "0xb5463951c4e2aa3da1eb709da4356ad4984a8337"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x50cad48c1ca7db58e09dcd3bf029bcdfc279f4e6"
+  },
+  {
+    "baseTokenSymbol": "PGX",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3f1f398887525d2d9acd154ec5e4a3979adffae6"
+  },
+  {
+    "baseTokenSymbol": "CPR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2c359f25b6f9a68eede31cf7da68a7bffd7b1c13"
+  },
+  {
+    "baseTokenSymbol": "BOMB",
+    "quotoTokenSymbol": "STARV3",
+    "pairContractAddress": "0x1f5f57db07d7202f357412eacc488f081cf89646"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x160fbf00ab5fbf0200c0cd4929aeaa2add25fb5b"
+  },
+  {
+    "baseTokenSymbol": "AKRE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x146a19c4c5bce250e82fe5e98a15764d3c6458d4"
+  },
+  {
+    "baseTokenSymbol": "OLAS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x62309056c759c36879cde93693e7903bf415e4bc000200000000000000000d5f-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xfef5d947472e72efbb2e388c730b7428406f2f95"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x58359563b3f4854428b1b98e91a42471e6d20b8e"
+  },
+  {
+    "baseTokenSymbol": "IUX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x140a56f263e20ff7e0cfdef9485d849a77944b16"
+  },
+  {
+    "baseTokenSymbol": "QUICK",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x747375305b825c49fb97ee0ac09d19ec9ef94bd2"
+  },
+  {
+    "baseTokenSymbol": "AI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x00df93b1f3b1185c0048d50ab3281311b64836c2"
+  },
+  {
+    "baseTokenSymbol": "AURUM",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xabee7668a96c49d27886d1a8914a54a5f9805041"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "ICHI",
+    "pairContractAddress": "0xc26e1a0cdab4bf5141530c49f3360f162c5db5db"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x53c38755748745e2dd7d0a136fbcc9fb1a5b83b2-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xa3fa99a148fa48d14ed51d610c367c61876997f1"
+  },
+  {
+    "baseTokenSymbol": "USDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb4d852b92148eaa16467295975167e640e1fe57a"
+  },
+  {
+    "baseTokenSymbol": "NWS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x524a818d070db565ba96dbc0810c9e79cfa70003"
+  },
+  {
+    "baseTokenSymbol": "RAI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x44d6428a79eb0da3ec66381dc0079b5a943172e6"
+  },
+  {
+    "baseTokenSymbol": "PERI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x98f675b60769abc732ee59685bffa19ea3c8e81c"
+  },
+  {
+    "baseTokenSymbol": "BTC-S",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9c559661cff20d73fa435f6040c2c81b748f1b9f000100000000000000000e4a-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0xa147901a0bb2b6da6b9e10c69020285db7ecd0df"
+  },
+  {
+    "baseTokenSymbol": "LUNA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x8c39c7fe380bdf86b6c3b20057fe7a0bc1e82393"
+  },
+  {
+    "baseTokenSymbol": "OSAK",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4d93e22ea5455d12632bd7c27198acfbb05e3027"
+  },
+  {
+    "baseTokenSymbol": "VINU",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa6a378dd8feb5f6a4a7fe97c0c4c841f7069740b"
+  },
+  {
+    "baseTokenSymbol": "DOLZ",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc56ddb5c93b8e92b9409dce43a9169aa643495b8"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x61f7d1f537e959d62265a76bf1ac40eb3e338de7"
+  },
+  {
+    "baseTokenSymbol": "GET",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x2e3f22e9a1c2470b2e293351f48c99e1fd788f32"
+  },
+  {
+    "baseTokenSymbol": "MOONED",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x2d252d4a903a450afa9dac54cb696f0690259a62"
+  },
+  {
+    "baseTokenSymbol": "HASHAI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xbbe52b708f174bced543eec5e7abb09c4e055af8"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x384c1b95027b73a98fe31ea5b4b7b031b9ddd724"
+  },
+  {
+    "baseTokenSymbol": "ELECTRIC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x16d82bd234222b39c309da37a6f54df11994207a"
+  },
+  {
+    "baseTokenSymbol": "SFL",
+    "quotoTokenSymbol": "stMATIC",
+    "pairContractAddress": "0xefb6416712f426d3c00370488b3da014c518cab5"
+  },
+  {
+    "baseTokenSymbol": "SYN",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x15d2bba6a56420745c86fb0b1e1b7a591d22a17b"
+  },
+  {
+    "baseTokenSymbol": "ALI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x960fdfe0de1079459493a7e3aa857f8ce0b34016"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x0d34e5dd4d8f043557145598e4e2dc286b35fd4f000000000000000000000068-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xc2132d05d31c914a87c6611c10748aeb04b58e8f"
+  },
+  {
+    "baseTokenSymbol": "MegaDoge",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2ebda57edd4d4a5edb3fa46e960e7cb11c3379ea"
+  },
+  {
+    "baseTokenSymbol": "GENESIS",
+    "quotoTokenSymbol": "QUICK",
+    "pairContractAddress": "0xf0696be85fa54f7a8c9f20aa98aa4409cd5c9d1b"
+  },
+  {
+    "baseTokenSymbol": "CRMS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe8a715d97388fab85ab0cff707a63dd79096c9e9"
+  },
+  {
+    "baseTokenSymbol": "GMT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb2131540048397d2c958bb5cc38b6db0e3c8fe88"
+  },
+  {
+    "baseTokenSymbol": "BTC.b",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xdc57a53f2b94e4f1292679bbacb1e787f1898cf0"
+  },
+  {
+    "baseTokenSymbol": "MNW",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1abc944412f8c8cfafb3fe7764fa954739aab044"
+  },
+  {
+    "baseTokenSymbol": "MLS",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xfabc5ec75d07a7bb6af59f03c993727db584dc14"
+  },
+  {
+    "baseTokenSymbol": "FXS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf850c261adc576e6713d14af590a40d55936a982"
+  },
+  {
+    "baseTokenSymbol": "DOGA",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x98d6e1d06cf4b1222dc4ff15313511457d222bbd"
+  },
+  {
+    "baseTokenSymbol": "MANA",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xdc2f79c9e670c02b4d1c545cabef71353c40151f"
+  },
+  {
+    "baseTokenSymbol": "PLA",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xde6daa8d1580545f07264dda9cfc40c3d6862b1a"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe89fae1b4ada2c869f05a0c96c87022dadc7709a"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0xcd578f016888b57f1b1e3f887f392f0159e26747"
+  },
+  {
+    "baseTokenSymbol": "SUSHI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe15e9d2a5af5c1d3524bbc594ddc4a7d80ad27cd"
+  },
+  {
+    "baseTokenSymbol": "GIDDY",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xde990994309bc08e57aca82b1a19170ad84323e8"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x90bc3e68ba8393a3bf2d79309365089975341a43"
+  },
+  {
+    "baseTokenSymbol": "ICE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x9e3880647c07ba13e65663de29783ecd96ec21de"
+  },
+  {
+    "baseTokenSymbol": "CPLE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x613e24ec04fa61a5967cccc90cdc1d9513f73d5a"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa4bf339fc51541dbdda6a805b1cba602833398b5"
+  },
+  {
+    "baseTokenSymbol": "CHAMP",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xba4349397ed27d01d69d3085c26943721a36a624"
+  },
+  {
+    "baseTokenSymbol": "RIB",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3d5dc73702718a19602c0efdad94856ad74be09f"
+  },
+  {
+    "baseTokenSymbol": "GRT",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xe0f9f08dcbbce8842093d097336673ad1951e703"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x2ef7246ee624aaf0cc19f98cbd4fd31392a938f8"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "WBTC",
+    "pairContractAddress": "0x4183db4a5a1a3612b17459ba4e072aa59f302e89"
+  },
+  {
+    "baseTokenSymbol": "ROY",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7b23afe559433aace4d61ed65e225a74094defcb"
+  },
+  {
+    "baseTokenSymbol": "MaticX",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x12cfbfff0ea06a04dfa50d8597143313c3dd75d4"
+  },
+  {
+    "baseTokenSymbol": "GENE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3d4219987fbb25c3dcf73fbd9aa85fbe3c7411d9"
+  },
+  {
+    "baseTokenSymbol": "USDC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x019011032a7ac3a87ee885b6c08467ac46ad11cd"
+  },
+  {
+    "baseTokenSymbol": "PLOT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x78fd833ec4464d3d6d470e5853dbfc2de0ca6f5b"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xf099b7c3bd5a221aa34cb83004a50d66b0189ad0000100000000000000000036-0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6-0x2791bca1f2de4661ed88a30c99a7a9449aa84174"
+  },
+  {
+    "baseTokenSymbol": "SP",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x47cdb07cc4f0078f9122ebb77b565dfebf26668b000100000000000000000e29-0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270-0x72d31b6dd46daae07391036097a2cb4648991ecd"
+  },
+  {
+    "baseTokenSymbol": "UN",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x68160c550c20780d44c4aa015dc8192911487051"
+  },
+  {
+    "baseTokenSymbol": "arbiter",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xbece0222de4ee3ded7a8d812367a6bc0abe776ce"
+  },
+  {
+    "baseTokenSymbol": "TXAG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x89977f6bc8d2efc9c15b12f31f659ae6982ba1ac"
+  },
+  {
+    "baseTokenSymbol": "BGEM",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x23cddb589d580ea9da19ab4aeee0225240f5812f"
+  },
+  {
+    "baseTokenSymbol": "SHIB",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xcb74861913e799dd2bcfcb8ac9a7126d8f32a24d"
+  },
+  {
+    "baseTokenSymbol": "MKR",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x2e1dd4f941164e1f346e07fdaac54b5e4a4f5995"
+  },
+  {
+    "baseTokenSymbol": "RNDR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x316f76ac99020fee6b2c99e7125f24bb987bca54"
+  },
+  {
+    "baseTokenSymbol": "LCD",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc7cfd91ee811e1fc981a07cf6890ea3db1b4e542"
+  },
+  {
+    "baseTokenSymbol": "GET",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3f79187726f13d894ec63e3a70f10ac8ce596318"
+  },
+  {
+    "baseTokenSymbol": "xDG",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x010f15d8c641b7d2b721481a55e6caff6556a803"
+  },
+  {
+    "baseTokenSymbol": "pointless",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x13fd676a5a5f028780f160da116ff23106ed1f9c"
+  },
+  {
+    "baseTokenSymbol": "UERII",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x95a4f0b776c1b358e703c3988f0cf6de26ad9aa2"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "miMATIC",
+    "pairContractAddress": "0xd98eef295f78dddd104a8645854c7f8714b39b88"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xa34cd266ff045cab3c4704461118ee610766d7a1"
+  },
+  {
+    "baseTokenSymbol": "CRS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc28cfd6da4e53fb8f4f1b588f3247c7488ed68df"
+  },
+  {
+    "baseTokenSymbol": "arbiter",
+    "quotoTokenSymbol": "WRLD",
+    "pairContractAddress": "0x49eb63a66a15e5f689d6cd55090d3a6a33fddadc"
+  },
+  {
+    "baseTokenSymbol": "RETRO",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x69dcae97a1286b112a8bd75bd9147bd0a3207756"
+  },
+  {
+    "baseTokenSymbol": "DE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf436631c980f971bcaf33307be9546861d448a12"
+  },
+  {
+    "baseTokenSymbol": "pBORA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4ef715bd838546a967a60e004b52b00407f3b59b"
+  },
+  {
+    "baseTokenSymbol": "CONE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf9739d81c5060cc48b74964819ea428efce098a5"
+  },
+  {
+    "baseTokenSymbol": "miMATIC",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7212d38aa05d4d76c9af19721fda00c21b7f8b28"
+  },
+  {
+    "baseTokenSymbol": "mOCEAN",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xb625b5c990e88ae07970dd359be6abc07ac4717e"
+  },
+  {
+    "baseTokenSymbol": "CRV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7433afe84df37d0954ff87d7f5788f124f8597f8"
+  },
+  {
+    "baseTokenSymbol": "COT",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x0d117bbc0e51b4a64b1410bcd5b58ddf5bcf3c13"
+  },
+  {
+    "baseTokenSymbol": "CROWD",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc34f686947df1e91e9709777cb70bc8a5584ce92"
+  },
+  {
+    "baseTokenSymbol": "NXD",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x999fc000f3f5176306c0753bad01d6a37644feef"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "AAVE",
+    "pairContractAddress": "0x4917bc6b8e705ad462ef525937e7eb7c6c87c356"
+  },
+  {
+    "baseTokenSymbol": "PolyDoge",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xe5c1b80ad67ccdfe387c57a136bc92edb8f73807"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x7a7374873de28b06386013da94cbd9b554f6ac6e"
+  },
+  {
+    "baseTokenSymbol": "WBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xba91ae7312ace1137c15786177cbe687fd2d73d0"
+  },
+  {
+    "baseTokenSymbol": "TRC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xe43e9a77c4aaa5c40e3a36cb1e1e2986a2a2aed9"
+  },
+  {
+    "baseTokenSymbol": "DSRUN",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xc31de038a2d85c17ffb7a2d720590c8988c1939c"
+  },
+  {
+    "baseTokenSymbol": "VOXEL",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa830ff28bb7a46570a7e43dc24a35a663b9cfc2e"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x45963db838a070cf7be8e7046fd63e23d376c665"
+  },
+  {
+    "baseTokenSymbol": "BNB",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x0359001070cf696d5993e0697335157a6f7db289"
+  },
+  {
+    "baseTokenSymbol": "UNI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xc45092e7e73951c6668f6c46acfca9f2b1c69aef"
+  },
+  {
+    "baseTokenSymbol": "stMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x26770cc2c612e5c97eb70a6531fa9d5098ef74ab"
+  },
+  {
+    "baseTokenSymbol": "LOE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x97cc4e46c8a4945d4fea1321c4a41b666bdfb75e"
+  },
+  {
+    "baseTokenSymbol": "crvUSD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x5225010a0ae133b357861782b0b865a48471b2c5-0x3c499c542cef5e3811e1192ce70d8cc03d5c3359-0xc4ce1d6f5d98d65ee25cf85e9f2e9dcfee6cb5d6"
+  },
+  {
+    "baseTokenSymbol": "GODL",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x38e65e915f8e4b0529f12a3f5a9c7708598e7ba2"
+  },
+  {
+    "baseTokenSymbol": "TRADE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xfe1e093238bfab3c7813056d496e724165493222"
+  },
+  {
+    "baseTokenSymbol": "tBTC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x17506a2e7c4d96943abcc0928cfc385a54c2d4c4"
+  },
+  {
+    "baseTokenSymbol": "STAR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x6de0ca91ef19a6ce9f02a423ae2df89fe09bff0f"
+  },
+  {
+    "baseTokenSymbol": "PAS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x3cc64165dd7665983b77ba0d5778cc4c520cc2ab"
+  },
+  {
+    "baseTokenSymbol": "LCD",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd9c2c978915b907df04972cb3f577126fe55143c"
+  },
+  {
+    "baseTokenSymbol": "CONE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xc3266f3ce2433e0fb83d3ae8be49a155f6230a6f"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x36128d5436d2d70cab39c9af9cce146c38554ff0000100000000000000000008-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xd6df932a45c0f255f85145f286ea0b292b21c90b"
+  },
+  {
+    "baseTokenSymbol": "1INCH",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xa8dff218fa2da0e7dcca15c850dad9b2c5470942"
+  },
+  {
+    "baseTokenSymbol": "COMP",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x495b3576e2f67fa870e14d0996433fbdb4015794"
+  },
+  {
+    "baseTokenSymbol": "KLIMA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x1607fc872e20692b9e51fa73ebc836c1608d6e9c"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x71083873027583cf3b6a94c5baddc20482c587ee"
+  },
+  {
+    "baseTokenSymbol": "WETH",
+    "quotoTokenSymbol": "DAI",
+    "pairContractAddress": "0x6bad0f9a89ca403bb91d253d385cec1a2b6eca97"
+  },
+  {
+    "baseTokenSymbol": "HIGHER",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4ea4f2d978e7594bde80d84d66c39cd0650f1c30"
+  },
+  {
+    "baseTokenSymbol": "MEL",
+    "quotoTokenSymbol": "GNUS",
+    "pairContractAddress": "0x7949a4ccd794c561acd791ac96b361f676e42018"
+  },
+  {
+    "baseTokenSymbol": "PORT3",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xc23c1897fe0980c6b9db71995f10db8a7dc7ffcc"
+  },
+  {
+    "baseTokenSymbol": "Vollar",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x57477d7c9f55a4f71e98c9e04f657da893f362b3"
+  },
+  {
+    "baseTokenSymbol": "RAI",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x06cf2b69a8aa2f9f27c5a0a231a8e06090f69ca5"
+  },
+  {
+    "baseTokenSymbol": "WPC",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf6291fdfb6918368c8c3fb9a7719659adbd8f9bf"
+  },
+  {
+    "baseTokenSymbol": "MKR",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x3a749c6d6a590d4cf894717ab4f520030fe00737"
+  },
+  {
+    "baseTokenSymbol": "ICHI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x13d5e61838d93f7962c52dc921fd7c0ccc092e35"
+  },
+  {
+    "baseTokenSymbol": "REVV",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xe4139dbf19e9c8d880f915711c8674022979d432"
+  },
+  {
+    "baseTokenSymbol": "STG",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7d6964a1195151e0d12ad47f678d198a933f4f70"
+  },
+  {
+    "baseTokenSymbol": "AAVE",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x20fb28b6209ed80eee40894baa9a199c07b03e55"
+  },
+  {
+    "baseTokenSymbol": "NSFW",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x9646a93d64b19ad3e1a9ea6e4c2c112a41a59d3a"
+  },
+  {
+    "baseTokenSymbol": "MOVE",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xcb4c27f7f72ec09a8ee7b4fcf18a82d2eaebb425"
+  },
+  {
+    "baseTokenSymbol": "TEL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xaff4b36e6fe04d6f94b3f09ee899ee5900a7b93b"
+  },
+  {
+    "baseTokenSymbol": "SHTS",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x60a6ebcc5d1626daf111cb8e0c79aa6aab48dd3d"
+  },
+  {
+    "baseTokenSymbol": "crvUSD",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x864490cf55dc2dee3f0ca4d06f5f80b2bb154a03-0x2791bca1f2de4661ed88a30c99a7a9449aa84174-0xc4ce1d6f5d98d65ee25cf85e9f2e9dcfee6cb5d6"
+  },
+  {
+    "baseTokenSymbol": "OSAK",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xdfff04c3def792c95df35cc4202fc444cc596bab"
+  },
+  {
+    "baseTokenSymbol": "CASH",
+    "quotoTokenSymbol": "ICHI",
+    "pairContractAddress": "0x8ced58a2de3c2ea5d3ced3eb4331158c8cf985fb"
+  },
+  {
+    "baseTokenSymbol": "GNS",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x32a222f69d00e717845a3d857d0392d6a25a2acd"
+  },
+  {
+    "baseTokenSymbol": "SAND",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x3b12801631cf018c2addbc7dbb5e7e75e055f035"
+  },
+  {
+    "baseTokenSymbol": "COMP",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x2260e0081a2a042dc55a07d379eb3c18be28a1f2"
+  },
+  {
+    "baseTokenSymbol": "KNC",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xd8b9e9444fcbf26bea4badd6142dd6a962bca86a"
+  },
+  {
+    "baseTokenSymbol": "MV",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf2128442ba7f5b4aaa7c5a817ec56e2f1930c32a"
+  },
+  {
+    "baseTokenSymbol": "GLTR",
+    "quotoTokenSymbol": "GHST",
+    "pairContractAddress": "0xb0e35478a389dd20050d66a67fb761678af99678"
+  },
+  {
+    "baseTokenSymbol": "W",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xafc0a3c448405fe06c5dc9bcd15b74142e757043"
+  },
+  {
+    "baseTokenSymbol": "SUPER",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x7bf7324f9fb3f438f16559a3aa3cd06f391cfcfc"
+  },
+  {
+    "baseTokenSymbol": "MTR",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xf3031eb5c42559dcade2208e58fc3e6a760169f5"
+  },
+  {
+    "baseTokenSymbol": "KPAPA",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x37af44875cec15c44f5a61dffa0d22deb2350e2a"
+  },
+  {
+    "baseTokenSymbol": "AMKT",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xa9eb7d6c511980334b17ed3ed69f21e653bc5cc5"
+  },
+  {
+    "baseTokenSymbol": "PAXG",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x6a990cbb01df842b00ff34c2b3126b76538cd872"
+  },
+  {
+    "baseTokenSymbol": "FOLO",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0x6a49bfac47668f0520bc9a8c473debfed037a093"
+  },
+  {
+    "baseTokenSymbol": "RADIO",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x622753917443b4c7e62ec7bd9933b2d16a7795e9"
+  },
+  {
+    "baseTokenSymbol": "DLYCOP",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x545257f7266302df3f30daf9ccdc85c27c832629"
+  },
+  {
+    "baseTokenSymbol": "NOTES",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xf241d673613d9bdea7ae29e7f6f8cd257d066af8"
+  },
+  {
+    "baseTokenSymbol": "CHAOS",
+    "quotoTokenSymbol": "BONSAI",
+    "pairContractAddress": "0x960b65e47a395404300792f07b34407d017112ef"
+  },
+  {
+    "baseTokenSymbol": "VDT",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x3b1591034e7c3d82c407f61beb396a65ead703c7"
+  },
+  {
+    "baseTokenSymbol": "DYDX",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x30933831b71710d0551b518b74032242b2a71d2c"
+  },
+  {
+    "baseTokenSymbol": "UERII",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0xa39df411ee314377606122d1aa4e03764131ee2b"
+  },
+  {
+    "baseTokenSymbol": "PBR",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0x53b02ad5f6615262ec5b483937260135429d5af9"
+  },
+  {
+    "baseTokenSymbol": "OVL3",
+    "quotoTokenSymbol": "USDT",
+    "pairContractAddress": "0xbd1a9469777b44a00128550840138895477b56d0"
+  },
+  {
+    "baseTokenSymbol": "FUSE",
+    "quotoTokenSymbol": "WETH",
+    "pairContractAddress": "0xfd4a63548134595cc101e5653622a8237a763631"
+  },
+  {
+    "baseTokenSymbol": "NDI",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0xd04491e3868e6ddb8fe6075fe9d2557f809c248d"
+  },
+  {
+    "baseTokenSymbol": "AXL",
+    "quotoTokenSymbol": "WMATIC",
+    "pairContractAddress": "0x4d3b1f289c7932f9cd18427ce28dc5fa79b7e7b6"
+  },
+  {
+    "baseTokenSymbol": "WMATIC",
+    "quotoTokenSymbol": "USDC",
+    "pairContractAddress": "0x96c7fc08d8cdacdb95a8613b19fffe4d54307263"
+  }
+]
